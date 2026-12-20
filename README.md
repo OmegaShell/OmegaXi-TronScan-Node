@@ -1,7 +1,12 @@
-<!-- omega-reference-overview -->
-> **OmegaShell research reference:** TRON explorer Node.js client reference. This repository preserves upstream documentation and is maintained for evaluation in [OmegaXi](https://github.com/OmegaShell/OmegaXi). It is not a standalone released Omega product. Existing upstream attribution and license terms apply.
-<!-- end omega-reference-overview -->
+<!-- omega-readiness-v1 -->
+<p><a href="https://github.com/OmegaShell/OmegaXi"><img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/omega-xi.svg" width="48" alt="OmegaXi"/></a></p>
 
+**Source reference · [OmegaXi](https://github.com/OmegaShell/OmegaXi)** · [Upstream](https://github.com/tronscan/tronscan-node-client)
+
+Independent explorer research reference; engine selection and integration pending.
+
+This repository has no separate commercial release target; readiness is tracked at the parent product. Original upstream documentation and license follow.
+<!-- end omega-readiness-v1 -->
 
 <h1 align="center">
   Tronscan Client
